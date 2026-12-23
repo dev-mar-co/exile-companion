@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Exile Companion
+Comment=Price checking companion for Path of Exile 2
+Comment[pt_BR]=Consulta de preços para Path of Exile 2
+Exec=exile-companion
+Icon=exile-companion
+Terminal=false
+Categories=Game;Utility;

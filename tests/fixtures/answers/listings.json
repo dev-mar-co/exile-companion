@@ -1,0 +1,11 @@
+{"result":[
+ {"id":"a1","listing":{"method":"psapi","indexed":"2026-06-18T17:37:35Z","stash":{"name":"1","x":2,"y":8},"price":{"type":"~b/o","amount":15,"currency":"exalted"},"fee":80861,"account":{"name":"SellerOne#0001","online":null}},
+  "item":{"realm":"poe2","w":2,"h":4,"icon":"https://web.poecdn.com/gen/image/example.png","id":"a1","fractured":true,"sockets":[{"group":0,"type":"rune"},{"group":1,"type":"rune"}],"name":"Invented Core","typeLine":"Trarthan Cannon","baseType":"Trarthan Cannon","rarity":"Rare","ilvl":82,"identified":true,"corrupted":true,
+  "properties":[{"name":"[Crossbow]","values":[],"displayMode":0},{"name":"[Quality]","values":[["+20%",1]],"displayMode":0},{"name":"[ElementalDamage|Elemental] Damage","values":[["111-169",4],["56-88",5]],"displayMode":0}],
+  "runeMods":["36% increased [Physical] Damage"],
+  "explicitMods":[{"description":"Adds 111 to 169 [Fire|Fire] Damage","hash":"stat.fractured.stat_709508406","flags":{"fractured":true},"mods":[{"name":"Cremating","tier":"P2","level":75}]},{"description":"+47 to [Accuracy|Accuracy] Rating","hash":"stat.explicit.stat_691932474","mods":[{"name":"of Radiance","tier":"S1","level":30}]}]}},
+ null,
+ {"id":"a2","gone":true,"listing":{"account":{"name":"SellerTwo#0002","online":null}},"item":{}},
+ {"id":"a3","listing":{"indexed":"2026-06-18T18:00:00Z","account":{"name":"SellerThree#0003","online":{"league":"Standard","status":"afk"}}},
+  "item":{"name":"","typeLine":"Corsair Cap","rarity":"Magic","ilvl":50,"identified":true,"explicitMods":["14% increased [ItemRarity|Rarity of Items] found"]}}
+]}

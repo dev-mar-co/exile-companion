@@ -1,0 +1,6 @@
+{"id":"Xch1","total":4,"result":{
+ "b1":{"id":"b1","listing":{"indexed":"2026-06-18T17:00:00Z","account":{"name":"SellerOne#0001","online":{"league":"Standard"}},"offers":[{"exchange":{"currency":"exalted","amount":400},"item":{"currency":"divine","amount":2,"stock":11}}]}},
+ "b2":{"id":"b2","listing":{"indexed":"2026-06-18T17:00:00Z","account":{"name":"SellerTwo#0002","online":{"league":"Standard","status":"afk"}},"offers":[{"exchange":{"currency":"exalted","amount":195},"item":{"currency":"divine","amount":1,"stock":3}}]}},
+ "b3":{"id":"b3","listing":{"indexed":"2026-06-18T17:00:00Z","account":{"name":"SellerThree#0003","online":null},"offers":[{"exchange":{"currency":"chaos","amount":33},"item":{"currency":"divine","amount":1,"stock":5}}]}},
+ "b4":{"id":"b4","listing":{"indexed":"2026-06-18T17:00:00Z","account":{"name":"SellerFour#0004","online":null},"offers":[{"exchange":{"currency":"chaos","amount":1},"item":{"currency":"divine","amount":1,"stock":5}},{"exchange":{"currency":"exalted","amount":1},"item":{"currency":"divine","amount":1,"stock":5}}]}}
+}}

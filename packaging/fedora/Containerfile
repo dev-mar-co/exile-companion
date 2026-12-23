@@ -1,0 +1,16 @@
+# Reproducible Fedora 44 build and test environment for Exile Companion.
+#   podman build -t exile-companion-dev packaging/fedora
+FROM registry.fedoraproject.org/fedora:44
+
+RUN dnf -y install --setopt=install_weak_deps=False \
+      gcc-c++ cmake ninja-build ccache git gdb clang-tools-extra libasan libubsan \
+      qt6-qtbase-devel qt6-qtbase-private-devel qt6-qtdeclarative-devel qt6-qtsvg-devel \
+      qt6-qtshadertools-devel qt6-qttools-devel qt6-qtimageformats \
+      libX11-devel libXtst-devel libXi-devel libXfixes-devel libxcb-devel \
+      xcb-util-wm-devel xcb-util-keysyms-devel libxkbcommon-devel \
+      xorg-x11-server-Xvfb openbox xdotool xprop xwininfo \
+      mesa-dri-drivers mesa-libGL-devel google-noto-sans-fonts dbus-daemon rpm-build \
+      desktop-file-utils \
+  && dnf clean all
+
+WORKDIR /src

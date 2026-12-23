@@ -1,0 +1,22 @@
+Item Class: Rings
+Rarity: Rare
+Dread Loop
+Ruby Ring
+--------
+Requires: Level 60
+--------
+Item Level: 80
+--------
+{ Implicit Modifier — Elemental, Fire, Resistance }
++25(20-30)% to Fire Resistance
+--------
+{ Prefix Modifier "Robust" (Tier: 3) — Life }
++90(85-99) to maximum Life
+{ Prefix Modifier "Magpie's" (Tier: 3) }
+10(8-11)% increased Rarity of Items found
+{ Suffix Modifier "of the Volcano" (Tier: 2) — Elemental, Fire, Resistance }
++35(31-35)% to Fire Resistance
+{ Suffix Modifier "of the Walrus" (Tier: 3) — Elemental, Cold, Resistance }
++30(26-30)% to Cold Resistance
+{ Suffix Modifier "of the Bear" (Tier: 4) — Attribute }
++20(17-20) to Strength

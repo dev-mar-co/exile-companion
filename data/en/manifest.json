@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "language": "en",
+ "source": {
+  "project": "https://github.com/Kvan7/Exiled-Exchange-2",
+  "commit": "ea5ef6ea9db83d4248b4e77a8c8f4f6b91f505b5",
+  "license": "MIT"
+ },
+ "files": {
+  "items.json": {
+   "sha256": "464779188d9e16e4d822ee598185a65fa3e9cf06fd23e09f14225337ba836861",
+   "records": 4060
+  },
+  "stats.json": {
+   "sha256": "b9d37719dbb50254629e75c196d3116533dad481b1982d727593fea723997ea0",
+   "records": 2519
+  },
+  "strings.json": {
+   "sha256": "402be8dbb26820b1e724c3cce7aa0d1ab4c7f2d98f25a29f27b3da5f62605a15",
+   "records": 71
+  }
+ }
+}
